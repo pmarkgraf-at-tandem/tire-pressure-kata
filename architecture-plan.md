@@ -1,5 +1,9 @@
 # Architecture Plan
 
+## Goal
+
+Convert Alarm to own the sensor it reports on. This will require changing several interfaces in the project, and use of a test double during unit tests.
+
 ## Deployed Configuration
 
 ```mermaid
@@ -15,7 +19,7 @@ flowchart LR
 flowchart LR
   interface[sensor trait]
   double(sensor <br>test double)
-  alarm --> interface --> sensor --> double
+  alarm --> interface --> double
   harness(test harness)
   harness --> alarm
   harness --> double
@@ -27,7 +31,7 @@ flowchart LR
 * [Test Double at Wikipedia](https://en.wikipedia.org/wiki/Test_double)
 * [Test Double at xUnitPatterns](http://xunitpatterns.com/Test%20Double.html)
 
-### Phil’ advice on using Test
+### Phil’s advice on using Test
 
 * Do not use a “mocking framework”
   * Code test doubles for yourself
