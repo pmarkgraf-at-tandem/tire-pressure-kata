@@ -2,11 +2,6 @@
 name = "tire_pressure"
 version = "0.1.0"
 edition = "2024"
-
-[lib]
-name = "tire_pressure"
-path = "src/lib.rs"
-
 description = "Tire Pressure Monitoring System Kata in Rust"
 
 [dependencies]
